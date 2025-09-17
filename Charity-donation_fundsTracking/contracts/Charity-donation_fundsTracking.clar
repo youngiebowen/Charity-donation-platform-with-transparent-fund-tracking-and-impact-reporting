@@ -323,7 +323,6 @@
 )
 
 ;; Read-only functions
-
 ;; Get charity information
 (define-read-only (get-charity (charity-id uint))
     (map-get? charities charity-id)
