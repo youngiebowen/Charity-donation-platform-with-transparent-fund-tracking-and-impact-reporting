@@ -227,7 +227,6 @@
         (ok donation-id)
     )
 )
-
 ;; Submit impact report
 (define-public (submit-impact-report
     (charity-id uint)
