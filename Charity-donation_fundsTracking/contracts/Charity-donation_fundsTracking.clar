@@ -267,7 +267,6 @@
         (ok report-id)
     )
 )
-
 ;; Allocate funds for specific purpose
 (define-public (allocate-funds
     (charity-id uint)
