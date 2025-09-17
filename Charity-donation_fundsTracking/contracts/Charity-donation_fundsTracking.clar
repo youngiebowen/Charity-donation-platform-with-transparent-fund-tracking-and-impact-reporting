@@ -159,7 +159,6 @@
         (ok charity-id)
     )
 )
-
 ;; Make a donation to a charity
 (define-public (donate (charity-id uint) (amount uint) (message (string-ascii 200)))
     (let (
