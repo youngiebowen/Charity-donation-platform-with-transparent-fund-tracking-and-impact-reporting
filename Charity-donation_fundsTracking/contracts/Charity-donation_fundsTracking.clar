@@ -369,7 +369,6 @@
         )
     )
 )
-
 ;; Check if charity is active
 (define-read-only (is-charity-active (charity-id uint))
     (match (map-get? charities charity-id)
