@@ -302,7 +302,6 @@
         (ok allocation-id)
     )
 )
-
 ;; Update charity status
 (define-public (update-charity-status (charity-id uint) (new-status uint))
     (let ((charity (unwrap! (map-get? charities charity-id) ERR-CHARITY-NOT-FOUND)))
