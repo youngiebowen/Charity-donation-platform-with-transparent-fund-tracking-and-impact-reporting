@@ -355,7 +355,6 @@
         ERR-CHARITY-NOT-FOUND
     )
 )
-
 ;; Get charity transparency score (based on reports vs funds raised)
 (define-read-only (calculate-transparency-score (charity-id uint))
     (let (
